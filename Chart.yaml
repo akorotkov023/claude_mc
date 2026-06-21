@@ -1,0 +1,6 @@
+apiVersion: v2
+name: http-headers-inspector
+description: A simple Python app that displays incoming HTTP request headers
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
